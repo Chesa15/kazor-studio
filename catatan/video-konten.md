@@ -1,6 +1,6 @@
 # Video konten (Reels/TikTok)
 
-Dari sesi "konten kazor". Status per 25 Des 2026.
+Dari sesi "konten kazor". Status per 2 Jan 2027.
 
 ## Cara kerja
 - Kirim preview dulu. Render final cuma kalau pemilik bilang "render".
@@ -14,7 +14,14 @@ Dari sesi "konten kazor". Status per 25 Des 2026.
 - Pakai kata "kita", bukan "gue". Nggak usah pakai tanggal, bulan, atau kotak kamera.
 - Musik yang hype, pergantian lagunya halus.
 
+### Video BTS (di balik layar)
+- Pemilik jadi tokoh utama. Kalau belum jelas orangnya yang mana, kirim gambar berhuruf dan minta ditunjuk.
+- Satu klip sekali pakai. Kalau harus diulang, taruh di belakang. Versi lebar lalu zoom yang nyambung boleh.
+- Urut siang ke malam, jangan balik ke siang lagi. Video semua, tanpa foto, tanpa teks.
+- Potongan jatuh di ketukan lagu.
+
 ## Status
+- BTS foto angkatan sekolah: final v6 jadi (20 detik, ditutup adegan flare).
 - Promo harga 2026: final jadi.
 - Recap 2026: final v2 jadi (tiga video tumpuk, tanpa suara klien).
 - POV pantai: baru preview v3, 15 detik. Menunggu keputusan: cari 4 foto lagi dari sesi pantai yang sama (2 potret, 2 landscape), atau langsung render final.
